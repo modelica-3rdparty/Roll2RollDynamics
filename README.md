@@ -1,9 +1,5 @@
 # Roll2RollDynamics
 
-> **Need this calibrated or extended for your system?**
-> We run fixed-scope 2-week simulation sprints (Modelica, FMU, FEA, and control) for engineering teams.
-> Contact: [contact@nouseng.co](mailto:contact@nouseng.co) | [nouseng.co](https://nouseng.co) | [LinkedIn](https://www.linkedin.com/in/senolvedat)
-
 A Modelica library for roll-to-roll web handling: tension, traction, winding,
 pressure nips and lateral tracking in converting lines, printing presses,
 coaters, calenders, belt drives and belt-driven carriages.
